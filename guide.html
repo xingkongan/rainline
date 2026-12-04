@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雨线 RAINLINE · 玩法说明</title>
+<meta name="description" content="雨线 RAINLINE 玩法说明：擦身涨倍率、三种局内变数、车流读法、上手顺序。">
+<style>
+:root{--cyan:#66e0ff;--pink:#ff4f9d;--amber:#ffb24a;--ink:#0a0d16;--paper:#0d1220;--fg:#dfe6f5;--dim:#8b98b5}
+*{box-sizing:border-box}
+body{margin:0;background:
+  radial-gradient(1200px 600px at 20% -10%, rgba(102,224,255,.10), transparent 60%),
+  radial-gradient(900px 520px at 90% 0%, rgba(255,79,157,.10), transparent 55%),
+  linear-gradient(180deg,#070a14,#0a0f1c 40%,#080b14);
+  color:var(--fg);font:16px/1.85 "PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;padding:0 20px 80px}
+.wrap{max-width:760px;margin:0 auto}
+header{padding:56px 0 8px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:36px}
+.kicker{font-size:12px;letter-spacing:.34em;color:var(--cyan);text-transform:uppercase;margin-bottom:14px}
+h1{font-size:34px;line-height:1.3;margin:0 0 10px;letter-spacing:.02em;
+  background:linear-gradient(92deg,#ffffff,#9fe8ff 42%,#ff9ecb);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:21px;margin:52px 0 14px;padding-left:13px;border-left:3px solid var(--cyan);letter-spacing:.02em}
+h3{font-size:17px;margin:30px 0 10px;color:#b9d6ff}
+p{margin:0 0 18px;color:#cfd8ea}
+strong{color:#fff;font-weight:600}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:rgba(102,224,255,.10);
+  border:1px solid rgba(102,224,255,.22);color:#a9e9ff;padding:1px 6px;border-radius:5px}
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.14),transparent);margin:44px 0}
+.tw{overflow-x:auto;margin:0 0 24px;border-radius:12px;border:1px solid rgba(255,255,255,.09);
+  background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01))}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:420px}
+th,td{padding:11px 15px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06);vertical-align:top}
+th{color:var(--cyan);font-weight:500;font-size:12.5px;letter-spacing:.10em;background:rgba(102,224,255,.055);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child{color:#fff;white-space:nowrap}
+ul,ol{margin:0 0 20px;padding-left:22px}
+li{margin:6px 0;color:#cfd8ea}
+ol{counter-reset:c}
+footer{margin-top:60px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);
+  color:var(--dim);font-size:13px;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(102,224,255,.35)}
+a:hover{color:#fff;border-bottom-color:#fff}
+.play{display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:11px 22px;border-radius:999px;
+  border:1px solid rgba(102,224,255,.5);color:#eafcff;font-size:14px;letter-spacing:.05em;
+  background:rgba(102,224,255,.10);border-bottom:1px solid rgba(102,224,255,.5);transition:.2s}
+.play:hover{background:rgba(102,224,255,.22);box-shadow:0 0 22px rgba(102,224,255,.28)}
+@media(max-width:560px){
+  h1{font-size:26px}h2{font-size:19px;margin-top:40px}
+  body{padding:0 15px 60px;font-size:15px}
+  header{padding-top:34px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Rainline / 游玩手册</div>
+  <h1>雨线 RAINLINE · 玩法说明</h1>
+  <a class="play" href="./">▶ 直接开骑</a>
+</header>
+
+<p>雨下得像有人在拿水管冲挡风玻璃。高架下面是空的，护栏外是霓虹打湿的光带，前面一长串尾灯红得发糊。你没有刹车踏板——这台悬浮摩托只有油门，速度自己往上爬。</p>
+<p>游戏的全部内容就一句话：在这条不会结束的高架上活久一点，擦着别人的车边超过去。</p>
+<hr>
+<h2>一、这局在做什么</h2>
+<p>无尽生存赛。没有终点线，撞三次结束，分数按里程和风险动作累加。</p>
+<p>区别于一般的跑酷，这里没有金币也没有加速带倒计时，驱动你往前压的只有一样东西：<strong>离别人的车越近，分涨得越快</strong>。所以输赢不在反应快慢，在你敢不敢把安全距离吃掉。</p>
+<hr>
+<h2>二、操作</h2>
+<div class="tw"><table>
+<thead><tr><th>平台</th><th>转向</th><th>开始 / 重开</th><th>其他</th></tr></thead><tbody>
+<tr><td>桌面</td><td><code>A</code> <code>D</code> 或 <code>←</code> <code>→</code></td><td><code>空格</code> / <code>Enter</code></td><td><code>R</code> 重开 · <code>P</code> 或 <code>Esc</code> 暂停 · <code>M</code> 静音</td></tr>
+<tr><td>手机</td><td>按住屏幕左半 / 右半</td><td>点「开始骑行」或结算页「再来一次」</td><td>右下角全屏键 · 右上角暂停键</td></tr>
+</tbody></table></div>
+<p>转向是连续的，没有车道吸附。按住多久就偏多少，松手会自己回正一点，但不会瞬移——想并线就得提前。</p>
+<p>手机建议横过来玩，再点右下角全屏键。竖着也能跑，只是视野窄，跟车距离会判断得吃力。</p>
+<hr>
+<h2>三、血是怎么掉的</h2>
+<p>一局三条命，掉法只有两种。</p>
+<p><strong>撞车</strong>。撞上任何一辆车：扣 1 血，速度立刻砍到当时的 45%，接下来 1.5 秒车身闪烁——这段时间再撞不扣血，算是给你一个把车摆正的缓冲。同时倍率掉 0.6，但不会低于 ×1。</p>
+<p><strong>压线也算撞</strong>。这条最反直觉，也最容易吃亏。车身判定宽度是「车宽 1.9 米 + 后视镜 0.3 米」，半宽 1.55 米，和你在屏幕上看到的车身一样宽。四条车道各宽 3 米，你停在两条道中间的线上，左右各留 1.5 米——正好小于 1.55，两边都够得着。所以想省事压线走，等于把两条道的车都当作会撞。</p>
+<p>三条命清零，结算。结算页给你四项：里程、擦身次数、最高倍率、存活时间。</p>
+<hr>
+<h2>四、分从哪来</h2>
+<p>总分是四项相加，后三项都要乘当前倍率。</p>
+<div class="tw"><table>
+<thead><tr><th>来源</th><th>触发</th><th>分值</th></tr></thead><tbody>
+<tr><td>里程</td><td>每前进 1 米</td><td>1 分</td></tr>
+<tr><td>擦身</td><td>从车侧 0.8 米以内切过去</td><td>50 × 倍率</td></tr>
+<tr><td>氮气垫</td><td>踩中路面上的发光横条</td><td>120 × 倍率，附带 2 秒加速</td></tr>
+<tr><td>雾区脱困</td><td>进雾后一路没撞，驶出雾区</td><td>150 × 倍率</td></tr>
+<tr><td>匝道收窄脱困</td><td>同上，穿过被护栏挤窄的路段</td><td>260 × 倍率</td></tr>
+<tr><td>施工区脱困</td><td>同上，穿过被封掉一条道的路段</td><td>350 × 倍率</td></tr>
+</tbody></table></div>
+<p>里程是底薪，一局跑个两万米也就两万分。真正拉开差距的是擦身：贴着车跑一分钟，倍率能到 ×3 以上，那时一次擦身就是 150 分，一次脱困就是一千出头。</p>
+<hr>
+<h2>五、倍率才是主角</h2>
+<ul><li>擦身成功：<strong>倍率 +0.1</strong>，上限 <strong>×5</strong></li><li>五秒内没有新的擦身：开始衰减，<strong>每秒 -0.35</strong>，最低回到 ×1</li><li>撞一次：<strong>-0.6</strong></li></ul>
+<p>看得出来，这是个逼你贴脸的设计。保守跑法能跑很久，分数涨得像蜗牛；激进跑法分数翻倍，但三次撞击很快就用完了。五秒的衰减窗口给了你一个节奏：要么连续找车蹭，要么就接受分数掉回 ×1。</p>
+<p>实际打起来的手感是：<strong>前两分钟攒倍率，两分钟之后靠倍率赌命</strong>。因为车流密度一直在涨，到后面想连续擦身不需要冒险，车会自己挤过来。</p>
+<hr>
+<h2>六、三种局内变数</h2>
+<p>跑过 16 到 26 秒之后，路上开始出现变数，之后每 28 到 44 秒来一次。每次提前约 110 米给预告——屏幕中央出现角标，同时有一声提示音；这个距离在满速下大约 2.5 秒，够你决定是减速还是硬闯。</p>
+<p><strong>雾区</strong>（长 300–470 米） 能见度从 300 多米压到 96 米，屏幕边缘起一层灰蓝雾幕，天上的城市灯光整片熄掉。雾里车速不会变，所以危险全在“看得见但来不及”——前车从雾里出来的时候，留给你的距离通常只剩两三个车身。</p>
+<p><strong>施工区</strong>（长 260–380 米，封一条道） 锥桶排成斜线把你往内侧赶，尽头是一道隔离墙，墙上沿一条琥珀光带，入口有频闪警示牌。被封的那条道里不会再生成车流，卡在里面的车会被清走，所以这段路是“少一条道但更干净”，不是“更堵”。</p>
+<p><strong>匝道收窄</strong>（长 220–340 米，护栏内推 1.5 米） 两侧护栏往中间收，可走宽度从四条道缩到三条。收放都是 170 米渐变，不是瞬间切换——早期的版本只有 45 米，满速下等于每秒张合一次，看起来像车道突然变宽，非常容易误判，后来改掉了。</p>
+<p><strong>脱困怎么算</strong>：进这一段之后、驶出之前没有撞过车，驶出的瞬间结算，分直接乘当前倍率。撞过一次就没分，但也不会追加惩罚。雾区可以和施工或收窄叠加，同一时间能走的道永远不少于两条。</p>
+<hr>
+<h2>七、车流怎么读</h2>
+<p>四条道，每条道有自己固定的车速：从内到外分别是你的速度的 38%、46%、54%、62%。同一条道上的车速度完全一致，所以永远不会互相追尾叠在一起——你看到的两辆车重叠，只可能是不同车道。</p>
+<p>这个设定的副作用是：<strong>每条道变成了一条传送带</strong>。内道慢，外道快，你要超车就往外并，要稳住就贴内道。跨道穿插的缝一直存在，因为相邻两条道的相对速度差够大。</p>
+<p>密度从每百米 0.9 辆爬到 3.0 辆，150 秒走完，中间还套着一个 26 秒周期的涨落——松的时候你能连续找到空档，紧的时候整排车贴在一起。这个呼吸节奏和变数的排程是联动的：宽缝期放占道的重变数，收紧期放雾区。</p>
+<hr>
+<h2>八、速度与氮气</h2>
+<p>起步 18 米/秒（65 km/h），封顶 75 米/秒（270 km/h），逼近封顶的时间常数是 45 秒——也就是说大约 45 秒能到 63%，两分钟之后基本贴着上限跑。</p>
+<p>氮气垫踩上去给 2 秒额外 26 米/秒的推力，同时倍率临时 +1.5。它出现的间隔是 16 到 26 秒，位置随机。</p>
+<p>氮气的正确用法不是拿它冲分，是<strong>在被堵住的时候用来撕开缺口</strong>。因为它只持续两秒，用来赶路是浪费，用来从两辆车中间穿过去才是救命。</p>
+<hr>
+<h2>九、四条新手死法</h2>
+<ol><li><strong>贴着前车尾巴换道</strong>。后视镜里看着有缝，并过去发现第三道有车。正确做法是先松一点距离再并。</li><li><strong>在施工段抄内线</strong>。锥桶是实心的，挡板也是实心的，撞上去和撞车一样扣血。</li><li><strong>收窄前不并线</strong>。护栏从 170 米外开始收，很多人到跟前才动，那时候横向速度已经不够了。</li><li><strong>在雾里按常态速度读距离</strong>。雾里能见度 96 米，满速 75 米/秒，也就是说你只能看到 1.3 秒之后的世界。</li></ol>
+<hr>
+<h2>十、上手顺序</h2>
+<p>别一上来就追求擦身，会死得很快。分三步。</p>
+<p><strong>第一步，只用一件事</strong>：把车稳定摆在两条车道线中间。听起来废话，但它是后面所有操作的地基——压线等于同时得罪两条道。</p>
+<p><strong>第二步，练擦身</strong>。找一条外侧快车道，从车侧半个车身的位置切过去，听到提示音、看到分数跳动，就说明判定生效了。0.8 米的窗口比想象中宽，多试几次就有肌肉记忆。</p>
+<p><strong>第三步，练变数</strong>。雾区先减速到六七成，习惯之后再加回去；施工区提前两百米并到内侧；收窄区一看到角标就先并线，别等护栏动。</p>
+<p>三步都顺了，再去想倍率怎么才能不掉。那时候你会发现，难点不是技术，是克制——看见缝就想钻，往往是这局结束的原因。</p>
+<hr>
+<h2>十一、手机上多看一眼</h2>
+<ul><li>一定要点右下角的全屏键，浏览器地址栏会吃掉将近十分之一的画面</li><li>转向是按住，不是滑动；两根手指同时按住会互相抵消，只用一根</li><li>进游戏前把其他开着游戏的标签页关掉。同一个浏览器里第二个 WebGL 画布经常创建失败，那是显存被前一个页面占着，不是游戏的问题</li><li>手机默认走“轻量”渲染，湿地面反射换成假的倒影，帧率优先</li></ul>
+<hr>
+<h2>十二、给好奇的人：URL 参数</h2>
+<p>在地址后面加这些能改开局状态，方便试玩和排查。</p>
+<div class="tw"><table>
+<thead><tr><th>参数</th><th>作用</th></tr></thead><tbody>
+<tr><td><code>?auto=1</code></td><td>跳过开始页，直接开局</td></tr>
+<tr><td><code>?hp=9</code></td><td>开局血量改成 9</td></tr>
+<tr><td><code>?fog=1</code></td><td>开局就进入一段无限长的雾区</td></tr>
+<tr><td><code>?work=1</code></td><td>开局右侧车道摆一段 240 米施工</td></tr>
+<tr><td><code>?narrow=1</code></td><td>开局收窄，把护栏推进来</td></tr>
+<tr><td><code>?lite=1</code></td><td>强制走轻量渲染（关真反射）</td></tr>
+<tr><td><code>?debug=1</code></td><td>左上角显示诊断面板，左下角显示帧率与绘制量</td></tr>
+</tbody></table></div>
+<p>组合起来玩更有意思，比如 <code>?auto=1&amp;hp=9&amp;fog=1</code> 就是在雾里练判断。</p>
+<hr>
+<p>雨线不是那种能一把通关的游戏。它就是一条路，你骑上去，看自己能撑多久，然后点“再来一次”。</p>
+<footer>
+  <span>雨线 RAINLINE · 单文件网页游戏</span>
+  <span><a href="./">返回游戏</a></span>
+</footer>
+</div>
+</body>
+</html>
